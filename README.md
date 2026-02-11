@@ -1,16 +1,14 @@
-# 🌟 Aarab Nishchal's Portfolio
+# 🌟 Aziz ansari Portfolio
 
 <div align="center">
 
   <!-- Logo -->
   <img src="public/images/logo.svg" alt="Portfolio Logo" width="120" height="120">
 
-### ✨ Student Developer | Chief Problem Solver | Solution Sorcerer
+### ✨ Software Developer | Chief Problem Solver | Solution Sorcerer
 
 <kbd>My space on the web</kbd> showcasing modern web development with stunning dark aesthetics
 
-![Portfolio Banner](https://img.shields.io/badge/Portfolio-Live%20Demo-9333ea?style=for-the-badge&logo=vercel&logoColor=white)
-[![MIT License](https://img.shields.io/badge/📄%20License-MIT-00D26A?style=for-the-badge)](https://opensource.org/license/mit)
 
 </div>
 
@@ -33,8 +31,8 @@
 
 A modern, responsive portfolio website built with **Next.js 15** and **React 19**, featuring stunning dark aesthetics and smooth animations. This project showcases advanced web development practices with a focus on performance, accessibility, and user experience.
 
-**🌐 Live Demo:** [aarab.vercel.app](https://aarab.vercel.app)
-**📱 GitHub:** [github.com/aarabii/An](https://github.com/aarabii/An)
+<!-- **🌐 Live Demo:** [aarab.vercel.app](https://aarab.vercel.app)
+**📱 GitHub:** [github.com/aarabii/An](https://github.com/aarabii/An) -->
 
 ## ✨ Features
 
@@ -129,8 +127,8 @@ A modern, responsive portfolio website built with **Next.js 15** and **React 19*
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/aarabii/An.git
-   cd An
+   git clone https://github.com/thecyber-aziz
+   cd portfolio
    ```
 
 2. **Install dependencies**
@@ -210,26 +208,8 @@ export const selfData = {
 
 ## 🔗 Connect
 
-<div align="center">
-
-| Platform         | Username                                                    | Link                         |
-| ---------------- | ----------------------------------------------------------- | ---------------------------- |
-| 🐙 **GitHub**    | [@aarabii](https://github.com/aarabii)                      | `https://github.com/aarabii` |
-| 💼 **LinkedIn**  | [Aarab Nishchal](https://linkedin.com/in/aarab-nishchal)    | Professional Network         |
-| 📸 **Instagram** | [@aarab.ii](https://instagram.com/aarab.ii)                 | Creative Updates             |
-| 🐦 **Twitter**   | [@aarab_ii](https://twitter.com/aarab_ii)                   | Tech Thoughts                |
-| 📧 **Email**     | [aarab.nishchal@gmail.com](mailto:aarab.nishchal@gmail.com) | Direct Contact               |
-
-</div>
+<!--  -->
 
 ---
 
-<div align="center">
 
-**Built with ❤️ by [Aarab Nishchal](https://aarab.vercel.app)**
-
-_Student Developer | Chief Problem Solver | Solution Sorcerer_
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-aarab.vercel.app-9333ea?style=for-the-badge)](https://aarab.vercel.app)
-
-</div>

@@ -69,7 +69,7 @@ export function EmailTemplate({
                 />
               </Column>
               <Column>
-                <Text style={brandText}>Aziz <Ansari></Ansari></Text>
+                <Text style={brandText}>Aziz</Text>
               </Column>
             </Row>
           </Section>
