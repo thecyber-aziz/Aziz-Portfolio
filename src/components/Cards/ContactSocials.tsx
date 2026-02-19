@@ -35,6 +35,12 @@ export const ContactSocials = () => {
       link: `https://leetcode.com/${selfData.socials_username.leetcode}`,
       initial: -10,
     },
+    {
+      Icon: PiTelegramLogo,
+      link: `https://t.me/${selfData.socials_username.telegram}`,
+      initial: -10,
+    },
+
   ];
 
   return (

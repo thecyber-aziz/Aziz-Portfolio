@@ -39,8 +39,8 @@ export const selfData = {
     instagram: "aziz_ansari_03",
     leetcode: "",
     linkedin: "aziz03",
-    // snapchat: "aarab.ii",
-    // telegram: "aarab_ii",
+    snapchat: "",
+    telegram: "",
     twitter: "",
   },
 };
