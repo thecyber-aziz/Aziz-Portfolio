@@ -42,7 +42,7 @@ export default function ResumeLayout({
     <>
       <link
         rel="preload"
-        href="\docs\MERN+NATIV_RESUME.PDF.pdf"
+        href="/docs/Aziz-mern-resume.pdf"
         as="fetch"
         type="application/pdf"
         crossOrigin="anonymous"

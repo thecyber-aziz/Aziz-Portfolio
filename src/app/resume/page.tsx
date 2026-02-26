@@ -27,7 +27,7 @@ export default function Resume() {
 
   const [isFullscreen, setIsFullscreen] = useState(false);
 
-  const PDF_URL = "./docs/MERN+NATIV_RESUME.pdf";
+  const PDF_URL = "/docs/Aziz-mern-resume.pdf";
 
 
 
@@ -147,7 +147,7 @@ export default function Resume() {
 
               <motion.a
                 href={PDF_URL}
-                download="./docs/MERN+NATIV_RESUME.pdf"
+                download="/docs/Aziz-mern-resume.pdf"
                 className="group relative flex items-center gap-2 px-6 py-3 rounded-xl overflow-hidden transition-all duration-300 font-medium text-primary-foreground"
                 style={{
                   background:
